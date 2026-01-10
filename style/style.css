@@ -43,6 +43,7 @@ font-weight: 500;
     border: none;
     color: #ffffff;
     cursor: pointer;
+    font-size: 18px;
 }
 .open-btn {
     height: 35px;
@@ -56,11 +57,22 @@ font-weight: 500;
     margin-bottom: 20px;
     cursor: pointer;
 }
+.open-btn img {
+    height: 20px;
+    width: 20px;
+    padding: 4px;
+    margin: -4px;
+}
+.img-arrow {
+    height: 14px;
+    width: 20px;
+}
 #banner .banner-section {
     background: url(../assets/hero-bg.png); 
     text-align: center; 
     padding: 115.5px 120px 179.5px;
     max-width: 1600px;
+    background-repeat:no-repeat ;
 }
 #banner .banner-section .content .line-1 {
     color: #ffffff;    
@@ -81,15 +93,79 @@ font-weight: 500;
     line-height: 32px;
     margin-bottom: 12px;
 }
-.work-btn {
-    padding: 16px 12px;
+.button-section {
+    margin: 30px auto;
+}
+.play-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 12px;
+  font-weight: 600;
+  font-size: 18px; 
+  color: #ffffff; 
+  border-radius: 4px;
+  cursor: pointer;
+  background: url(cropped-hands-woman-writing-book),rgba(0, 25, 49, 0.065);
+}
+
+.play-icon {
+  width: 0;
+  height: 0;
+  border-left: 12px solid white;
+  border-top: 7px solid transparent;
+  border-bottom: 7px solid transparent;
+}
+
+.note-container{
+    margin: 30px 120px;
+    text-align: center;
+    gap: 44px;
+}
+.heading-section h2 {
+    color: #001931;
+    font-size: 48px;
+    font-weight: 700;
+}
+.heading-section p {
+    font-size: 16px;
+    color: #627382;
+    font-weight: 400;
+    margin:16px;
+}
+.heading-section {
+    margin-bottom: 44px;
+}
+.card-section {
+    display: flex;
+    gap: 24px;
+}
+
+.card-section .img-area {
+    height: 60px;
+    width: 60px;
+    background: #f95555;
+    border-radius: 1000px;
+    padding: 12px;
+    margin: 16px auto;
+}
+.card-info {
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 8px 0px rgba(0, 0, 0, 0.06);
+    background: rgba(255, 255, 255, 1);
+    width: 322px;
+    
+}
+.card-info h4{
+    font-size: 24px;
     font-weight: 600;
-    border-radius: 4px;
-    border: 1px solid #ffffff;
-    color: #ffffff;
-    cursor: pointer;
-    background: url(cropped-hands-woman-writing-book),rgba(0, 25, 49, 0.065);
+    color: #001931;
+     margin: 16px auto; 
 }
+.card-prara {
+    font-size: 16px;
+    color: #627382;
+    font-weight: 400;
+    line-height: 20px;
 }
-
-
