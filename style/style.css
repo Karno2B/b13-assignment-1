@@ -1,14 +1,19 @@
 * {
- margin: 0; 
- padding: 0; 
- box-sizing: border-box;  
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box;  
 }
-/*shared style*/
+     /* ==============
+         shared style
+        ==============*/
 .inter {
-  font-family: "Inter", sans-serif;
-  font-optical-sizing: auto;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
 }
-/*main style*/
+    /*main style*/
+   /*=================
+     NAV SECTION CSS
+     ================*/
 nav {
     display: flex;
     justify-content: space-between;
@@ -29,12 +34,15 @@ nav .menu {
     list-style-type: none;
     gap: 32px;
 }
-nav li a {
-text-decoration: none;
-font-size: 16px;
-color: #000000;
-font-weight: 500;
+    nav li a {
+    text-decoration: none;
+    font-size: 16px;
+    color: #000000;
+    font-weight: 500;
 }
+    /*============ 
+      BUTTON CSS
+     ===========*/ 
 .btn {
     background: #30b868;
     padding: 16px 12px;
@@ -67,6 +75,32 @@ font-weight: 500;
     height: 14px;
     width: 20px;
 }
+.button-section {
+    margin: 30px auto;
+}
+.play-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 12px;
+    font-weight: 600;
+    font-size: 18px; 
+    color: #ffffff; 
+    border-radius: 4px;
+    cursor: pointer;
+    background: url(cropped-hands-woman-writing-book),rgba(0, 25, 49, 0.065);
+}
+
+.play-icon {
+    width: 0;
+    height: 0;
+    border-left: 12px solid white;
+    border-top: 7px solid transparent;
+    border-bottom: 7px solid transparent;
+}
+    /*=====================
+      BANNER SECTION  CSS
+      ===================*/
 #banner .banner-section {
     background: url(../assets/hero-bg.png); 
     text-align: center; 
@@ -93,29 +127,6 @@ font-weight: 500;
     line-height: 32px;
     margin-bottom: 12px;
 }
-.button-section {
-    margin: 30px auto;
-}
-.play-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 12px;
-  padding: 15px 12px;
-  font-weight: 600;
-  font-size: 18px; 
-  color: #ffffff; 
-  border-radius: 4px;
-  cursor: pointer;
-  background: url(cropped-hands-woman-writing-book),rgba(0, 25, 49, 0.065);
-}
-
-.play-icon {
-  width: 0;
-  height: 0;
-  border-left: 12px solid white;
-  border-top: 7px solid transparent;
-  border-bottom: 7px solid transparent;
-}
 
 .note-container{
     margin: 30px 120px;
@@ -140,7 +151,6 @@ font-weight: 500;
     display: flex;
     gap: 24px;
 }
-
 .card-section .img-area {
     height: 60px;
     width: 60px;
@@ -152,10 +162,9 @@ font-weight: 500;
 .card-info {
     padding: 20px;
     border-radius: 8px;
-    box-shadow: 0px 0px 8px 0px rgba(0, 0, 0, 0.06);
+    box-shadow: 0px 0px 8px 0px rgba(0, 0, 0, 0.105);
     background: rgba(255, 255, 255, 1);
     width: 322px;
-    
 }
 .card-info h4{
     font-size: 24px;
@@ -169,6 +178,9 @@ font-weight: 500;
     font-weight: 400;
     line-height: 20px;
 }
+   /*==================
+     BRAIN SECTION CSS
+    ==================*/ 
 .brain-container {
     display: flex;
     margin: auto 120px;
@@ -177,23 +189,23 @@ font-weight: 500;
     margin: 102px 60px;
 }
 .second-brain-box h3 {
- color: #30B868;
-font-size: 16px;
-font-weight: 500;
-line-height: 20px;
+    color: #30B868;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 20px;
 }
 .second-brain-box h1 {
-color: #001931;
-font-weight: 700;
-min-width: 700px;
-margin-bottom: 18px;
+    color: #001931;
+    font-weight: 700;
+    min-width: 700px;
+    margin-bottom: 18px;
 }
 .second-brain-box .box-p {
-max-width: 700px;
-font-size: 16px;
-color: #627382;
-margin-bottom: 18px;
-line-height: 20px;
+    max-width: 700px;
+    font-size: 16px;
+    color: #627382;
+    margin-bottom: 18px;
+    line-height: 20px;
 }
 .check-p {
     color: #001931;
@@ -201,27 +213,73 @@ line-height: 20px;
     display: flex;
 }
 .check-p img {
-height: 20px;
-width: 20px;
-margin-right: 6px;
-margin-bottom: 15px;
+    height: 20px;
+    width: 20px;
+    margin-right: 6px;
+    margin-bottom: 15px;
 }
+    /*=================
+     READY SECTION CSS
+    ===================*/
 .ready-container {
     margin: 60px 120px;
     text-align: center;
     padding: 80px 40px;
-    box-shadow: 0px 0px 8px 0px rgba(0, 0, 0, 0.06);
-    background: rgba(255, 255, 255, 1);
+    box-shadow: 0px 0px 8px 0px rgba(0, 0, 0, 0.176);
+    background: rgba(255, 255, 28, 0.064);
+    border-radius: 4px;
+    border: none;
 }
 .ready-container h1 {
-font-size: 40px;
-font-weight: 600;
-color: #001931;
+    font-size: 40px;
+    font-weight: 600;
+    color: #001931;
 }
 .ready-container p{
-color: #627382;
-margin: 12px auto;
+    color: #627382;
+    margin: 12px auto;
 }
 .ready-heading {
     margin-bottom: 24px ;
+}
+    /*===================
+      FOOTER SECTION CSS
+    =====================*/
+.footer-section {
+    background: #001931;
+    margin: 30px auto;
+    padding-top:30px;
+    padding-bottom: 30px;
+}
+.footer-container {
+    margin: 60px 120px;
+}
+.social-link {
+   display: flex;
+}
+.img-link {
+    display: flex;
+    justify-content: space-between;
+}
+.img-link h2{
+    color:#ffffff;
+    margin-bottom: 10px;
+}
+.img-link .social-link .img-area {
+    background: #ffffff;
+    height: 35px;
+    width: 35px;
+    border-radius: 1000px;
+    margin: 6px;
+}
+.img-area img { 
+    height: 20px;
+    width: 20px;
+    margin-top: 6px;
+    margin-left: 7px;
+}
+.copy-right {
+    color:#ffffff;
+    margin-top: 12px;
+    text-align: center;
 }
